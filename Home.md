@@ -19,6 +19,6 @@ Il consiste à suivre ces quelques étapes à chaque modifications du repo :
 * Créer une nouvelle branche (bouton "Branch" sur Sourcetree) avec un nom correspondant aux modifications qui vont être apportées
 * Faire ses modifications en faisant des "commit" au fur et à mesure
 * Faire un "pull request" :
-** test
+- test
 * "merge" le "pull request" si il est validé
 * Supprimer la branche
