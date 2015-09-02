@@ -1,7 +1,7 @@
 ### Créer un compte Github.com
 
 ### Télécharger et installer SourceTree
-Sourcetree est un client Git multiplatforme dont le principal avantage par rapport à git en ligne de commande est avant tout son interface graphique permettant de voir rapidement et facilement les modifications apportées au repo ainsi que de faire toutes les actions les plus communes en quelques clics ce qui permet d'éviter les erreurs.
+Sourcetree est un client Git multiplatforme dont le principal avantage par rapport à git en ligne de commande est avant tout son interface graphique permettant de voir rapidement et facilement les modifications apportées au repo ainsi que de faire toutes les actions les plus communes en quelques clics ce qui permet d'éviter les erreurs.  
 Téléchargez Sourcetree : http://www.sourcetreeapp.com/ et lancez l'installation
 
 Pendant l'installation:
