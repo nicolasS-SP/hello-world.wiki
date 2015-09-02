@@ -13,6 +13,5 @@ Pendant l'installation:
 
 Je conseille de mettre Sourcetree en anglais car les termes traduits sont moins clairs et peuvent induire en erreur.
 
-### Travailler sur le repo
-## test
-lol
+### Cloner le repo
+
