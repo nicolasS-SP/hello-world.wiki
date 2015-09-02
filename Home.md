@@ -13,5 +13,12 @@ Pendant l'installation:
 
 Je conseille de mettre Sourcetree en anglais car les termes traduits sont moins clairs et peuvent induire en erreur.
 
-### Cloner le repo
-
+### Github Flow
+Le Github Flow est une méthode de travail conseillée par Github pour apporter des modifications au repo.  
+Il consiste à suivre ces quelques étapes à chaque modifications du repo :
+* Créer une nouvelle branche (bouton "Branch" sur Sourcetree) avec un nom correspondant aux modifications qui vont être apportées
+* Faire ses modifications en faisant des "commit" au fur et à mesure
+* Faire un "pull request" :
+** test
+* "merge" le "pull request" si il est validé
+* Supprimer la branche
